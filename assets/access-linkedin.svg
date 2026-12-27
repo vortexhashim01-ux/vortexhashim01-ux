@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="44" viewBox="0 0 164 44" role="img" aria-label="LINKEDIN access panel">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#182031"/>
+      <stop offset="1" stop-color="#0A0F18"/>
+    </linearGradient>
+    <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8596B0"/>
+      <stop offset="0.42" stop-color="#2C394C"/>
+      <stop offset="1" stop-color="#4A5D78"/>
+    </linearGradient>
+    <linearGradient id="ig" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#F58529"/>
+      <stop offset="0.48" stop-color="#DD2A7B"/>
+      <stop offset="1" stop-color="#8134AF"/>
+    </linearGradient>
+    <linearGradient id="pf" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1677FF"/>
+      <stop offset="1" stop-color="#00B8E6"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="162.5" height="42.5" rx="9" fill="url(#bg)" stroke="url(#bd)" stroke-width="1.5"/>
+  <rect x="8" y="1.6" width="148" height="1" rx="0.5" fill="#FFFFFF" fill-opacity="0.10"/>
+  <rect x="5" y="5" width="34" height="34" rx="7" fill="#0A66C2" stroke="#6FB3F2" stroke-opacity="0.55" stroke-width="1"/>
+  <rect x="5.5" y="5.5" width="33" height="16" rx="6.5" fill="#FFFFFF" fill-opacity="0.08"/>
+  <g transform="translate(13.0 13.0) scale(0.7500)"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" fill="#FFFFFF"/></g>
+  <text x="47" y="19.5" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.1" fill="#F1F5F9">LINKEDIN</text>
+  <text x="47" y="32" font-family="Consolas, 'Courier New', monospace" font-size="7.2" letter-spacing="0.35" fill="#8994A8">shaik-hashim</text>
+  <circle cx="152.5" cy="11" r="2" fill="#00D9FF"/>
+  <path d="M 154 31 H 158" stroke="#3B4A61" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
