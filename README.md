@@ -1,9 +1,10 @@
 <p align="center">
-  <img src="assets/stark-hero.png" alt="STARK PROTOCOL: OMEGA — HASHIM, AI & Data Science developer and builder. Original crimson and gold Iron Man-inspired helmet with glowing cyan eyes, holographic arc reactor interfaces, and the line: Learning by building. Engineering what comes next." width="100%">
+  <img src="assets/stark-hero.png" alt="STARK PROTOCOL: OMEGA — HASHIM, AI &amp; Data Science developer and builder. Original crimson and gold armored torso with a glowing cyan arc reactor at its center, holographic interfaces on the right, and the line: Learning by building. Engineering what comes next." width="100%">
 </p>
 
 <p align="center">
-  <strong>AI &amp; Data Science Undergraduate</strong> &nbsp;·&nbsp; Developer &nbsp;·&nbsp; Builder<br>
+  <strong>AI &amp; Data Science Undergraduate</strong><br>
+  Developer &nbsp;·&nbsp; Builder<br>
   <sub>Learning by building. Engineering what comes next.</sub>
 </p>
 
@@ -28,7 +29,7 @@
 <sub>STARK INDUSTRIES // PRIVATE ENGINEERING &nbsp;·&nbsp; IDENTITY NODE 01</sub>
 
 <p align="center">
-  <img src="assets/helmet-emblem.png" alt="Original Iron Man-inspired crimson and gold helmet emblem with glowing cyan eyes" width="112">
+  <img src="assets/core-emblem.png" alt="Original crimson and gold armored arc reactor core emblem with a glowing cyan center" width="112">
 </p>
 
 <p align="center">
@@ -206,15 +207,15 @@ I'm actively learning and building across these areas. These are active lines of
 ```text
 $ jarvis research --status
 
-SYSTEM MODULE    : ACTIVE
-RESEARCH STATUS  : LEARNING & BUILDING
-DIVISION         : AI ENGINEERING
+SYSTEM MODULE   : ACTIVE
+RESEARCH STATUS : LEARNING
+DIVISION        : AI ENGINEERING
 
 > PYTHON  language + fundamentals
-> MACHINE LEARNING  math, models, evals
-> AI ENGINEERING  reliable LLM systems
+> MACHINE LEARNING  math + models
+> AI ENGINEERING  reliable LLM apps
 > INTELLIGENT AGENTS  tools + MCP
-> WORKFLOW AUTOMATION  n8n + webhooks
+> WORKFLOW AUTOMATION  n8n + hooks
 ```
 
 <p align="center">
